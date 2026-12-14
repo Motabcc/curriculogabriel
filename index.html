@@ -6,6 +6,7 @@
 <title>Gabriel Mota</title>
 <meta name="description" content="Gabriel Mota, estudante de Ciência da Computação na PUCPR. Gosto de dados, de automação e de transformar processo bagunçado em sistema.">
 <meta name="claude:search" content="Site pessoal de um estudante de Ciência da Computação, escrito em primeira pessoa e com troca entre português e inglês. Uma coluna simples com apresentação, o que ele está fazendo agora, projetos contados com a história de cada um, interesses, trajetória e contato. Estilo página pessoal de desenvolvedor, limpa, com um laranja como cor de destaque.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2048%2048%22%3E%3Crect%20width%3D%2248%22%20height%3D%2248%22%20rx%3D%2214%22%20fill%3D%22%23ff5a1f%22/%3E%3Cpath%20d%3D%22M7%2031c2-9%209-11%209-5s-7%205-4-2%2010-8%2010-1-6%206-3%201c2-3%205-5%208-6l8-4%22%20fill%3D%22none%22%20stroke%3D%22%23fff%22%20stroke-width%3D%223.4%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22/%3E%3Ccircle%20cx%3D%2238.5%22%20cy%3D%2213.5%22%20r%3D%223.6%22%20fill%3D%22%23ffc46b%22/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
@@ -50,6 +51,7 @@ h2{font-size:20px!important;margin-top:80px!important}
 .hero .wrap{max-width:1120px;margin:0 auto;padding:22px 20px 0;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(20px,4vw,56px);align-items:end}
 .top{grid-column:1/-1;display:flex;justify-content:space-between;align-items:center;margin-bottom:clamp(16px,4vw,40px)}
 .me{display:flex;align-items:center;gap:12px;font-weight:600}
+.me .logo{width:44px;height:44px;flex:none}
 .me i{display:grid;place-items:center;width:40px;height:40px;border-radius:50%;background:var(--acc);color:#fff;font-style:normal;font-weight:700;font-size:15px}
 #lang{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.3);color:#fff;border-radius:999px;font:500 14px "Instrument Sans",sans-serif;padding:0 14px;min-height:38px;cursor:pointer}
 #lang:hover{background:rgba(255,255,255,.22)}
@@ -75,7 +77,7 @@ h2{font-size:20px!important;margin-top:80px!important}
 <div class="stars"></div>
 <div class="wrap">
 <div class="top">
-<span class="me"><i>GM</i>Gabriel Mota</span>
+<span class="me"><svg class="logo" viewBox="0 0 48 48" role="img" aria-label="Símbolo do Gabriel: uma linha bagunçada que vira reta"><rect width="48" height="48" rx="14" fill="#ff5a1f"/><path d="M7 31c2-9 9-11 9-5s-7 5-4-2 10-8 10-1-6 6-3 1c2-3 5-5 8-6l8-4" fill="none" stroke="#fff" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/><circle cx="38.5" cy="13.5" r="3.6" fill="#ffc46b"/></svg>Gabriel Mota</span>
 <button id="lang" type="button" aria-label="Idioma / Language"><span lang="pt">English</span><span lang="en">Português</span></button>
 </div>
 <div class="txt">
@@ -348,6 +350,14 @@ h2{font-size:20px!important;margin-top:80px!important}
 <p lang="en">If you want to chat about data, projects or hackathons, reach out:</p>
 <p><a href="mailto:gmota.oficial@gmail.com">gmota.oficial@gmail.com</a> · <a href="https://www.linkedin.com/in/gabriel-mota1511/">LinkedIn</a> · <a href="https://github.com/Motabcc">GitHub</a></p>
 
+<style>
+.sig{margin-top:72px;padding-top:28px;border-top:1px solid var(--line);display:flex;gap:16px;align-items:center;color:var(--mute);font-size:15px}
+.sig svg{width:40px;height:40px;flex:none}
+</style>
+<div class="sig">
+<svg viewBox="0 0 48 48" aria-hidden="true"><rect width="48" height="48" rx="14" fill="#ff5a1f"/><path d="M7 31c2-9 9-11 9-5s-7 5-4-2 10-8 10-1-6 6-3 1c2-3 5-5 8-6l8-4" fill="none" stroke="#fff" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/><circle cx="38.5" cy="13.5" r="3.6" fill="#ffc46b"/></svg>
+<p style="margin:0"><span lang="pt">O símbolo é uma linha bagunçada que, no meio do caminho, vira reta e chega num ponto. É o que eu gosto de fazer com processo, e também o momento que estou vivendo: saindo do suporte e indo pra engenharia.</span><span lang="en">The symbol is a tangled line that straightens out halfway and reaches a point. It's what I like doing with processes, and also where I am right now: moving from IT support into engineering.</span></p>
+</div>
 </main>
 <script>
 {

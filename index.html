@@ -14,7 +14,7 @@
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 "Instrument Sans",system-ui,-apple-system,sans-serif;-webkit-font-smoothing:antialiased}
-main{max-width:760px;margin:0 auto;padding:8px 20px 72px}
+main{max-width:760px;margin:0 auto;padding:8px 20px 0}
 a{color:inherit;text-decoration:underline;text-decoration-color:var(--acc);text-decoration-thickness:2px;text-underline-offset:4px}
 a:hover{color:var(--acc)}
 a:focus-visible,button:focus-visible{outline:2px solid var(--acc);outline-offset:3px;border-radius:4px}
@@ -345,20 +345,41 @@ h2{font-size:20px!important;margin-top:80px!important}
 <li><span class="y"><span lang="pt">2025 — 2028</span><span lang="en">2025 — 2028</span></span><span lang="pt">Ciência da Computação na PUCPR</span><span lang="en">Computer Science at PUCPR</span></li>
 </ul>
 
-<h2><span lang="pt">Bora conversar</span><span lang="en">Let's talk</span></h2>
-<p lang="pt">Se quiser trocar ideia sobre dados, projeto ou hackathon, me chama:</p>
-<p lang="en">If you want to chat about data, projects or hackathons, reach out:</p>
-<p><a href="mailto:gmota.oficial@gmail.com">gmota.oficial@gmail.com</a> · <a href="https://www.linkedin.com/in/gabriel-mota1511/">LinkedIn</a> · <a href="https://github.com/Motabcc">GitHub</a></p>
+</main>
 
 <style>
-.sig{margin-top:72px;padding-top:28px;border-top:1px solid var(--line);display:flex;gap:16px;align-items:center;color:var(--mute);font-size:15px}
-.sig svg{width:40px;height:40px;flex:none}
+.ft{margin-top:clamp(64px,9vw,120px);background:linear-gradient(180deg,#1b2bc4,#0b1150);color:#fff;position:relative;overflow:hidden}
+.ft .hills{display:block;width:100%;height:auto}
+.ft .in{max-width:1080px;margin:0 auto;padding:clamp(40px,6vw,72px) 20px 28px;display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:40px;align-items:end}
+.ft .big{display:flex;align-items:center;gap:18px}
+.ft .big svg{width:64px;height:64px;flex:none}
+.ft h2{all:unset;display:block;font-size:clamp(30px,4vw,46px);font-weight:700;letter-spacing:-.02em;line-height:1.05}
+.ft h2 em{font-style:normal;color:#ffc46b}
+.ft .cta{margin:18px 0 0;opacity:.9;max-width:30em}
+.ft nav{display:grid;gap:10px;justify-items:start}
+.ft nav a{color:#fff;text-decoration:none;font-weight:600;display:inline-flex;gap:10px;align-items:center;padding:8px 0;border-bottom:1px solid rgba(255,255,255,.25)}
+.ft nav a:hover{color:#ffc46b}
+.ft .base{max-width:1080px;margin:0 auto;padding:18px 20px 26px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-size:14px;opacity:.75;border-top:1px solid rgba(255,255,255,.15)}
+@media(max-width:720px){.ft .in{grid-template-columns:minmax(0,1fr)}}
 </style>
-<div class="sig">
-<svg viewBox="0 0 48 48" aria-hidden="true"><rect width="48" height="48" rx="14" fill="#ff5a1f"/><path d="M7 31c2-9 9-11 9-5s-7 5-4-2 10-8 10-1-6 6-3 1c2-3 5-5 8-6l8-4" fill="none" stroke="#fff" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/><circle cx="38.5" cy="13.5" r="3.6" fill="#ffc46b"/></svg>
-<p style="margin:0"><span lang="pt">O símbolo é uma linha bagunçada que, no meio do caminho, vira reta e chega num ponto. É o que eu gosto de fazer com processo, e também o momento que estou vivendo: saindo do suporte e indo pra engenharia.</span><span lang="en">The symbol is a tangled line that straightens out halfway and reaches a point. It's what I like doing with processes, and also where I am right now: moving from IT support into engineering.</span></p>
+<footer class="ft" id="contato">
+<div class="in">
+<div>
+<div class="big"><svg viewBox="0 0 48 48" role="img" aria-label="Símbolo do Gabriel"><rect width="48" height="48" rx="14" fill="#ff5a1f"/><path d="M7 31c2-9 9-11 9-5s-7 5-4-2 10-8 10-1-6 6-3 1c2-3 5-5 8-6l8-4" fill="none" stroke="#fff" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/><circle cx="38.5" cy="13.5" r="3.6" fill="#ffc46b"/></svg>
+<h2><span lang="pt">Sempre <em>correndo atrás</em>.</span><span lang="en">Always <em>chasing the next step</em>.</span></h2></div>
+<p class="cta"><span lang="pt">Quer trocar ideia sobre dados, projeto ou hackathon? Me chama.</span><span lang="en">Want to talk data, projects or hackathons? Reach out.</span></p>
 </div>
-</main>
+<nav aria-label="Contato">
+<a href="mailto:gmota.oficial@gmail.com">gmota.oficial@gmail.com →</a>
+<a href="https://www.linkedin.com/in/gabriel-mota1511/">LinkedIn →</a>
+<a href="https://github.com/Motabcc">GitHub →</a>
+</nav>
+</div>
+<div class="base">
+<span>© 2026 Gabriel Mota · Campo Largo, PR</span>
+<span lang="pt">Feito à mão, com HTML e café.</span><span lang="en">Handmade, with HTML and coffee.</span>
+</div>
+</footer>
 <script>
 {
 const root=document.documentElement,btn=document.getElementById('lang');

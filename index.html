@@ -1,0 +1,443 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-lang="pt">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gabriel Mota</title>
+<meta name="claude:search" content="Site pessoal e currículo online de um estudante de Ciência da Computação e estagiário de engenharia de software, com troca entre português e inglês. Abre com um pôster ilustrado ao entardecer: colinas, uma estrada com van de entregas, pacotes e um servidor iluminado. Traz linha do tempo de experiência, projetos com ilustrações próprias, stack e contato. Estilo portfólio de desenvolvedor.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@500;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fbfaf7,#0a0c1c);--ink:light-dark(#11132a,#eef0fb);--mute:light-dark(#585b72,#a5a9c2);--line:light-dark(#e4e3ec,#22264a);--card:light-dark(#ffffff,#121634);--soft:light-dark(#eef0ff,#0f1330);--blue:#2340ff;--deep:#0d1366;--hot:#ff6a3d;--sun:#ffc46b;--tagbg:light-dark(#e8ebff,#1b2152);--tagink:light-dark(#2340ff,#bcc5ff)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:76px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Sora,Inter,sans-serif;line-height:1.05;margin:0}
+a{color:inherit}a:focus-visible,button:focus-visible{outline:3px solid var(--hot);outline-offset:3px;border-radius:8px}
+.band{padding-block:clamp(48px,7vw,110px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.in{max-width:1180px;margin:0 auto}
+html[data-lang=pt] [lang=en],html[data-lang=en] [lang=pt]{display:none!important}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+nav{position:fixed;inset:0 0 auto;z-index:9;padding:14px max(5vw,16px);color:#fff;transition:background .25s,box-shadow .25s}
+nav.solid{background:rgba(13,19,102,.92);backdrop-filter:blur(10px);box-shadow:0 8px 30px rgba(5,8,40,.25)}
+nav .in{display:flex;align-items:center;gap:26px}
+nav .mark{display:flex;align-items:center;gap:10px;margin-right:auto;text-decoration:none;font:700 17px Sora,sans-serif}
+nav .mark i{display:grid;place-items:center;width:34px;height:34px;border-radius:10px;background:var(--hot);color:#1b0a05;font-style:normal;font-size:14px}
+nav .links a{text-decoration:none;font-weight:500;font-size:15px;opacity:.85}
+nav .links a:hover{opacity:1}
+nav .links{display:flex;gap:24px}
+#lang{display:flex;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.28);border-radius:999px;padding:3px;cursor:pointer;color:#fff;font:600 13px Inter,sans-serif}
+#lang span{padding:8px 12px;border-radius:999px;min-width:40px;text-align:center}
+html[data-lang=pt] #lang .pt,html[data-lang=en] #lang .en{background:#fff;color:var(--deep)}
+@media(max-width:640px){nav .links{display:none}}
+</style>
+<nav id="nav"><div class="in">
+<a class="mark" href="#top"><i>GM</i>Gabriel Mota</a>
+<div class="links">
+<a href="#exp"><span lang="pt">Experiência</span><span lang="en">Experience</span></a>
+<a href="#proj"><span lang="pt">Projetos</span><span lang="en">Projects</span></a>
+<a href="#contato"><span lang="pt">Contato</span><span lang="en">Contact</span></a>
+</div>
+<button id="lang" type="button" aria-label="Idioma / Language"><span class="pt">PT</span><span class="en">EN</span></button>
+</div></nav>
+
+<style>
+.hero{position:relative;color:#fff;background:linear-gradient(180deg,#0a0f55 0%,#1a28c9 46%,#3a4cff 70%,#ff8a5c 100%);padding:clamp(110px,14vw,150px) max(5vw,16px) 0;overflow:hidden;isolation:isolate}
+.hero .txt{position:relative;z-index:2;max-width:1180px;margin:0 auto}
+.hello{display:inline-flex;align-items:center;gap:10px;font-weight:500;font-size:15px;padding:7px 14px 7px 8px;border-radius:999px;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.22)}
+.hello b{width:9px;height:9px;border-radius:50%;background:#5dffa1;box-shadow:0 0 0 4px rgba(93,255,161,.25)}
+.hero h1{font-size:clamp(52px,10vw,128px);font-weight:800;letter-spacing:-.035em;margin:22px 0 18px;line-height:.95}
+.hero h1 em{font-style:normal;color:var(--sun)}
+.hero .role{font-size:clamp(18px,2.2vw,24px);font-weight:500;max-width:30em;margin:0 0 14px}
+.hero .bio{font-size:17px;max-width:36em;opacity:.88;margin:0 0 30px}
+.cta{display:flex;flex-wrap:wrap;gap:12px}
+.cta a{display:inline-flex;align-items:center;gap:10px;min-height:50px;padding:0 22px;border-radius:14px;text-decoration:none;font-weight:600;transition:transform .15s}
+.cta a:hover{transform:translateY(-2px)}
+.cta .p{background:var(--hot);color:#1b0a05;box-shadow:0 10px 30px rgba(255,106,61,.35)}
+.cta .s{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.35)}
+.cta svg{width:18px;height:18px}
+.scene{display:block;width:100%;height:auto;margin-top:clamp(-20px,-2vw,0px);position:relative;z-index:1}
+.stars{position:absolute;inset:0;z-index:0;background-image:radial-gradient(1.5px 1.5px at 12% 18%,#fff 50%,transparent 51%),radial-gradient(1px 1px at 28% 8%,#fff 50%,transparent 51%),radial-gradient(1.5px 1.5px at 46% 22%,#fff 50%,transparent 51%),radial-gradient(1px 1px at 64% 12%,#fff 50%,transparent 51%),radial-gradient(1.5px 1.5px at 82% 26%,#fff 50%,transparent 51%),radial-gradient(1px 1px at 92% 9%,#fff 50%,transparent 51%),radial-gradient(1px 1px at 6% 34%,#fff 50%,transparent 51%),radial-gradient(1px 1px at 74% 38%,#fff 50%,transparent 51%);opacity:.7}
+@keyframes drive{from{transform:translateX(0)}to{transform:translateX(18px)}}
+@keyframes blink{50%{opacity:.25}}
+.van{animation:drive 3s ease-in-out infinite alternate}
+.led{animation:blink 1.6s steps(2) infinite}
+.led2{animation:blink 2.2s steps(2) infinite .4s}
+</style>
+<header class="hero" id="top">
+<div class="stars"></div>
+<div class="txt">
+<span class="hello"><b></b><span lang="pt">Desenvolvimento de Produto na Salvy</span><span lang="en">Product Development at Salvy</span></span>
+<h1>Gabriel<br><em>Mota</em></h1>
+<p class="role"><span lang="pt">Construo sistemas internos e automações que deixam a operação mais simples. Ciência da Computação na PUCPR.</span><span lang="en">I build internal systems and automations that make operations simpler. Computer Science at PUCPR.</span></p>
+<p class="bio"><span lang="pt">Mapeio processos de ponta a ponta, olho com senso crítico o que dá pra mudar e transformo o que é manual em sistema. Gosto de dados, de bom design de software e de produtos que alguém de fato usa.</span><span lang="en">I map processes end to end, look critically at what can change and turn manual work into software. I like data, good software design and products people actually use.</span></p>
+<div class="cta">
+<a class="p" href="mailto:gmota.oficial@gmail.com"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>gmota.oficial@gmail.com</a>
+<a class="s" href="https://github.com/Motabcc"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48v-1.7c-2.78.6-3.37-1.34-3.37-1.34-.45-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.61.07-.61 1 .07 1.53 1.03 1.53 1.03.9 1.52 2.34 1.08 2.91.83.09-.65.35-1.08.63-1.33-2.22-.25-4.55-1.11-4.55-4.94 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.64 0 0 .84-.27 2.75 1.02a9.5 9.5 0 0 1 5 0c1.91-1.29 2.75-1.02 2.75-1.02.55 1.37.2 2.39.1 2.64.64.7 1.03 1.59 1.03 2.68 0 3.84-2.34 4.69-4.57 4.93.36.31.68.92.68 1.85v2.75c0 .27.18.58.69.48A10 10 0 0 0 12 2Z"/></svg>Motabcc</a>
+<a class="s" href="https://www.linkedin.com/in/gabriel-mota1511/"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5ZM3 9.5h4V21H3zM9.5 9.5h3.8v1.6h.06c.53-1 1.83-2.06 3.77-2.06 4.03 0 4.77 2.65 4.77 6.1V21h-4v-5.1c0-1.22-.02-2.79-1.7-2.79-1.7 0-1.96 1.33-1.96 2.7V21h-4z"/></svg>LinkedIn</a>
+</div>
+</div>
+
+<svg class="scene" viewBox="0 0 1440 520" preserveAspectRatio="xMidYMax slice" role="img" aria-labelledby="sct">
+<title id="sct">Entardecer sobre colinas: um galpão, uma estrada com van de entregas levando pacotes até um servidor iluminado e um celular com chip</title>
+<defs>
+<radialGradient id="sunG" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#fff1c9"/><stop offset=".45" stop-color="#ffc46b"/><stop offset="1" stop-color="#ffc46b" stop-opacity="0"/></radialGradient>
+<linearGradient id="h1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7b6bff"/><stop offset="1" stop-color="#5a4fe0"/></linearGradient>
+<linearGradient id="h2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3d33c9"/><stop offset="1" stop-color="#2a22a0"/></linearGradient>
+<linearGradient id="h3" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1b1a7a"/><stop offset="1" stop-color="#0e0f4d"/></linearGradient>
+<linearGradient id="road" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2a2c63"/><stop offset="1" stop-color="#14163d"/></linearGradient>
+<linearGradient id="srv" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#2b3170"/><stop offset="1" stop-color="#171a45"/></linearGradient>
+<linearGradient id="glass" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#4b62ff"/><stop offset="1" stop-color="#2340ff"/></linearGradient>
+</defs>
+<circle cx="1060" cy="250" r="190" fill="url(#sunG)"/>
+<circle cx="1060" cy="250" r="72" fill="#ffd98c"/>
+<path d="M0 300 C 180 230 330 250 470 280 S 760 210 920 250 1220 220 1440 260 V520 H0Z" fill="url(#h1)" opacity=".85"/>
+<path d="M0 360 C 160 310 300 320 450 345 S 740 290 900 320 1200 300 1440 330 V520 H0Z" fill="url(#h2)"/>
+<g fill="#1f1a8c"><path d="M1180 322 l14 -46 l14 46z"/><path d="M1208 318 l11 -36 l11 36z"/><path d="M220 338 l13 -42 l13 42z"/><path d="M244 336 l10 -30 l10 30z"/></g>
+<path d="M0 420 C 200 390 360 400 520 412 S 860 385 1040 400 1300 392 1440 405 V520 H0Z" fill="url(#h3)"/>
+<!-- road -->
+<path d="M-20 520 C 200 470 420 455 640 452 S 1060 440 1460 430 V470 C 1060 482 860 490 640 494 S 220 505 -20 560Z" fill="url(#road)"/>
+<path d="M60 500 C 260 470 440 474 640 472 S 1060 460 1440 450" fill="none" stroke="#ffc46b" stroke-width="3" stroke-dasharray="22 20" opacity=".8"/>
+<!-- warehouse -->
+<g transform="translate(150 356)">
+<ellipse cx="85" cy="110" rx="120" ry="10" fill="#070833" opacity=".5"/>
+<path d="M0 40 L85 0 L170 40 V108 H0Z" fill="#f4f2ff"/>
+<path d="M85 0 L170 40 V108 H85Z" fill="#cfcaff"/>
+<path d="M-8 44 L85 -6 L178 44" fill="none" stroke="#ff6a3d" stroke-width="9" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="48" y="58" width="74" height="50" fill="#14163d"/>
+<path d="M48 70H122M48 82H122M48 94H122" stroke="#2f3370" stroke-width="3"/>
+<rect x="14" y="56" width="22" height="18" rx="2" fill="#ffd98c"/><rect x="134" y="56" width="22" height="18" rx="2" fill="#ffd98c"/>
+<text x="85" y="38" text-anchor="middle" font-family="Sora,sans-serif" font-weight="800" font-size="15" fill="#2340ff">SALVY</text>
+</g>
+<!-- van -->
+<g transform="translate(560 404)"><g class="van">
+<ellipse cx="72" cy="60" rx="78" ry="7" fill="#070833" opacity=".55"/>
+<path d="M0 12 Q0 4 8 4 H96 V52 H0Z" fill="#ffffff"/>
+<path d="M96 14 H122 L144 34 V52 H96Z" fill="#e9e6ff"/>
+<path d="M102 20 H120 L136 34 H102Z" fill="#4b62ff"/>
+<rect x="0" y="40" width="144" height="12" fill="#ff6a3d"/>
+<rect x="14" y="16" width="34" height="18" rx="3" fill="#ffc9a8"/><path d="M31 16V34" stroke="#e08a5c" stroke-width="3"/>
+<rect x="54" y="16" width="30" height="18" rx="3" fill="#ffc9a8"/><path d="M69 16V34" stroke="#e08a5c" stroke-width="3"/>
+<circle cx="30" cy="54" r="11" fill="#14163d"/><circle cx="30" cy="54" r="4" fill="#9aa3d9"/>
+<circle cx="116" cy="54" r="11" fill="#14163d"/><circle cx="116" cy="54" r="4" fill="#9aa3d9"/>
+<circle cx="142" cy="44" r="3" fill="#ffd98c"/>
+</g></g>
+<!-- data cable -->
+<path d="M960 392 C 940 330 900 300 860 300" fill="none" stroke="#ffc46b" stroke-width="3" stroke-dasharray="4 8"/>
+<!-- server -->
+<g transform="translate(940 254)">
+<ellipse cx="62" cy="186" rx="90" ry="9" fill="#070833" opacity=".55"/>
+<rect x="0" y="0" width="124" height="184" rx="12" fill="url(#srv)" stroke="#5964c9" stroke-width="2"/>
+<g fill="#0c0e30"><rect x="12" y="14" width="100" height="34" rx="6"/><rect x="12" y="58" width="100" height="34" rx="6"/><rect x="12" y="102" width="100" height="34" rx="6"/><rect x="12" y="146" width="100" height="26" rx="6"/></g>
+<g fill="#5dffa1"><circle class="led" cx="26" cy="31" r="4"/><circle class="led2" cx="26" cy="75" r="4"/><circle class="led" cx="26" cy="119" r="4"/></g>
+<g fill="#ff6a3d"><circle class="led2" cx="40" cy="31" r="4"/><circle cx="40" cy="119" r="4"/></g>
+<g stroke="#2f3580" stroke-width="3"><path d="M60 26H100M60 36H90M60 70H100M60 80H84M60 114H100M60 124H94"/></g>
+<rect x="12" y="146" width="100" height="26" rx="6" fill="#121548"/>
+<text x="62" y="164" text-anchor="middle" font-family="Inter,sans-serif" font-weight="600" font-size="12" fill="#9fb0ff">postgres</text>
+</g>
+<!-- phone -->
+<g transform="translate(1150 300)">
+<ellipse cx="50" cy="150" rx="66" ry="8" fill="#070833" opacity=".55"/>
+<rect x="0" y="0" width="100" height="148" rx="16" fill="#14163d" stroke="#ffffff" stroke-opacity=".55" stroke-width="2"/>
+<rect x="9" y="12" width="82" height="118" rx="8" fill="url(#glass)"/>
+<path d="M30 30 L42 20 H70 V72 H30Z" fill="#ff6a3d"/>
+<rect x="38" y="34" width="24" height="26" rx="3" fill="#ffd36b"/>
+<path d="M38 47H62M50 34V60" stroke="#d9a63a" stroke-width="2"/>
+<rect x="20" y="88" width="60" height="7" rx="3.5" fill="#fff" opacity=".9"/>
+<rect x="20" y="102" width="42" height="7" rx="3.5" fill="#fff" opacity=".55"/>
+<circle cx="50" cy="139" r="4" fill="#2f3370"/>
+</g>
+<!-- foreground -->
+<path d="M0 500 C 240 492 520 512 760 506 S 1200 494 1440 500 V520 H0Z" fill="#0a0c1c" opacity=".55"/>
+<g font-family="Inter,sans-serif" font-size="14" font-weight="600" fill="#ffffff" opacity=".9">
+<text x="235" y="345" text-anchor="middle" lang="pt">operação</text><text x="235" y="345" text-anchor="middle" lang="en">operations</text>
+<text x="1002" y="240" text-anchor="middle">backend</text>
+<text x="1200" y="288" text-anchor="middle" lang="pt">cliente</text><text x="1200" y="288" text-anchor="middle" lang="en">customer</text>
+</g>
+</svg>
+</header>
+
+<style>
+.strip{background:#0a0c1c;color:#dfe3ff;padding:18px max(5vw,16px);overflow:hidden}
+.strip .in{display:flex;gap:clamp(16px,3vw,40px);flex-wrap:wrap;justify-content:space-between;font-size:15px}
+.strip span{display:flex;align-items:center;gap:10px}
+.strip i{width:8px;height:8px;border-radius:50%;background:var(--hot);flex:none}
+</style>
+<div class="strip"><div class="in">
+<span><i></i>Campo Largo, PR</span>
+<span><i></i><span lang="pt">BCC · PUCPR · formatura prevista em 2028</span><span lang="en">CS · PUCPR · graduating 2028</span></span>
+<span><i></i><span lang="pt">Foco: backend, sistemas internos e dados</span><span lang="en">Focus: backend, internal systems and data</span></span>
+</div></div>
+
+<style>
+.sec h2{font-size:clamp(36px,5vw,60px);font-weight:800;letter-spacing:-.025em}
+.sec .sub{color:var(--mute);font-size:17px;margin:14px 0 clamp(32px,4vw,56px);max-width:36em}
+.tl{position:relative;display:grid;gap:22px;padding-left:34px}
+.tl::before{content:"";position:absolute;left:9px;top:8px;bottom:8px;width:2px;background:linear-gradient(var(--hot),var(--blue) 60%,var(--line))}
+.job{position:relative;background:var(--card);border:1px solid var(--line);border-radius:22px;padding:clamp(22px,3vw,34px);box-shadow:0 1px 0 var(--line),0 20px 50px -30px rgba(20,30,120,.35)}
+.job::before{content:"";position:absolute;left:-34px;top:30px;width:20px;height:20px;border-radius:50%;background:var(--bg);border:5px solid var(--hot)}
+.job.old::before{border-color:var(--blue)}
+.job header{display:flex;justify-content:space-between;align-items:baseline;gap:8px 20px;flex-wrap:wrap;margin-bottom:4px}
+.job h3{font-size:clamp(22px,2.6vw,28px)}
+.job .when{font-weight:600;font-size:14px;color:var(--hot);background:light-dark(#fff0ea,#2a1610);padding:5px 12px;border-radius:999px}
+.job.old .when{color:var(--tagink);background:var(--tagbg)}
+.job .co{color:var(--mute);margin:4px 0 18px;font-weight:500}
+.job ul{margin:0;padding:0;list-style:none;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:12px}
+.job li{background:var(--soft);border-radius:14px;padding:14px 16px;font-size:15.5px}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+.tags span{font-size:13px;font-weight:600;padding:6px 12px;border-radius:999px;background:var(--tagbg);color:var(--tagink)}
+</style>
+<section class="band sec" id="exp"><div class="in">
+<h2><span lang="pt">Experiência</span><span lang="en">Experience</span></h2>
+<p class="sub"><span lang="pt">Do suporte técnico no TJPR ao código de produção.</span><span lang="en">From IT support at a state court to production code.</span></p>
+<div class="tl">
+<article class="job">
+<header><h3>Salvy</h3><span class="when"><span lang="pt">out 2026 — hoje</span><span lang="en">Oct 2026 — present</span></span></header>
+<p class="co"><span lang="pt">Estagiário de Desenvolvimento de Produto · operadora móvel digital (MVNO) · remoto</span><span lang="en">Product Development Intern · digital mobile carrier (MVNO) · remote</span></p>
+<ul lang="pt">
+<li>Criação de códigos de rastreio em massa no back-office interno: seleciona os envios e gera tudo de uma vez.</li>
+<li>Regras no backend que barram pedidos inconsistentes, como tipos de chip misturados.</li>
+<li>Correção de automações e novos alertas operacionais no Slack, reduzindo retrabalho.</li>
+<li>Mapeamento do fluxo de envio da criação ao fim, apontando o que mudar, atualizar e automatizar.</li>
+<li>Validação de endereço, integração de serialização com parceiro e e-mails transacionais.</li>
+</ul>
+<ul lang="en">
+<li>Bulk tracking-code creation in the internal back-office: select shipments and generate them all at once.</li>
+<li>Backend rules that block inconsistent orders, such as mixed SIM types.</li>
+<li>Fixed automations and built new operational Slack alerts, cutting rework.</li>
+<li>Mapping the shipping flow from creation to completion, pointing out what to change, update and automate.</li>
+<li>Address validation, serialization integration with a partner and transactional emails.</li>
+</ul>
+<div class="tags"><span>TypeScript</span><span>Postgres</span><span>Docker</span><span>Storybook</span><span>Resend</span><span lang="pt">Arquitetura hexagonal</span><span lang="en">Hexagonal architecture</span><span>DDD</span></div>
+</article>
+<article class="job old">
+<header><h3>TJPR</h3><span class="when"><span lang="pt">dez 2025 — jun 2026</span><span lang="en">Dec 2025 — Jun 2026</span></span></header>
+<p class="co"><span lang="pt">Estagiário de TI · Tribunal de Justiça do Estado do Paraná · presencial</span><span lang="en">IT Intern · Paraná State Court of Justice · on-site</span></p>
+<ul lang="pt"><li>Suporte técnico e manutenção preventiva e corretiva de hardware e software.</li><li>Diagnóstico de falhas de sistema e estações de trabalho, mantendo os usuários internos operando.</li><li>Apoio à gestão de incidentes e à aplicação de políticas de segurança da informação.</li></ul>
+<ul lang="en"><li>Technical support plus preventive and corrective maintenance of hardware and software.</li><li>Diagnosed system and workstation failures, keeping internal users running.</li><li>Supported incident management and information security policies.</li></ul>
+</article>
+</div>
+</div></section>
+
+<style>
+#learn{background:var(--soft)}
+.shelf{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr));gap:18px;align-items:end}
+.book{position:relative;border-radius:6px 16px 16px 6px;padding:22px 20px 20px 30px;min-height:250px;display:flex;flex-direction:column;color:#fff;box-shadow:inset 10px 0 0 rgba(0,0,0,.18),0 24px 40px -24px rgba(10,15,80,.55)}
+.book h3{font-size:22px;line-height:1.1;margin:14px 0 6px}
+.book .au{font-size:14px;opacity:.85}
+.book .st{align-self:flex-start;font-size:12.5px;font-weight:700;padding:4px 10px;border-radius:999px;background:rgba(255,255,255,.22)}
+.book .bar{margin-top:auto;height:8px;border-radius:99px;background:rgba(255,255,255,.25);overflow:hidden}
+.book .bar i{display:block;height:100%;background:#fff;border-radius:99px}
+.book.next{background:var(--card)!important;color:var(--ink);border:2px dashed var(--line);box-shadow:none}
+.book.next .st{background:var(--tagbg);color:var(--tagink)}
+.prac{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px;align-items:center}
+.prac b{font-family:Sora,sans-serif;margin-right:6px}
+.prac span{padding:8px 14px;border-radius:12px;background:var(--card);border:1px solid var(--line);font-weight:600;font-size:15px}
+</style>
+<section class="band sec" id="learn"><div class="in">
+<h2><span lang="pt">O que estou aprendendo</span><span lang="en">What I'm learning</span></h2>
+<p class="sub"><span lang="pt">Trabalhar perto do produto mudou como eu vejo software: hoje penso em apostas, testes e design, não só em fazer funcionar. Um livro de cada vez, terminando antes de abrir o próximo.</span><span lang="en">Working close to product changed how I see software: now I think about bets, tests and design, not just making it work. One book at a time, finishing it before opening the next.</span></p>
+<div class="shelf">
+<article class="book" style="background:#0d1366"><span class="st"><span lang="pt">Lido</span><span lang="en">Read</span></span><h3>Shape Up</h3><span class="au">Ryan Singer</span><div class="bar"><i style="width:100%"></i></div></article>
+<article class="book" style="background:#ff6a3d"><span class="st"><span lang="pt">Terminando</span><span lang="en">Finishing</span></span><h3>Unit Testing</h3><span class="au">Vladimir Khorikov</span><div class="bar"><i style="width:80%"></i></div></article>
+<article class="book next"><span class="st"><span lang="pt">Próximo</span><span lang="en">Up next</span></span><h3>A Philosophy of Software Design</h3><span class="au">John Ousterhout</span></article>
+<article class="book next"><span class="st"><span lang="pt">Depois</span><span lang="en">After that</span></span><h3>Clean Architecture</h3><span class="au">Robert C. Martin</span></article>
+</div>
+<div class="prac"><b><span lang="pt">Na prática:</span><span lang="en">In practice:</span></b><span>Docker</span><span lang="pt">Testes</span><span lang="en">Testing</span><span lang="pt">Arquitetura hexagonal</span><span lang="en">Hexagonal architecture</span><span>DDD</span><span lang="pt">Produto</span><span lang="en">Product thinking</span></div>
+</div></section>
+
+<style>
+#proj{background:var(--bg)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:22px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:24px;overflow:hidden;display:flex;flex-direction:column;transition:transform .2s,box-shadow .2s}
+.card:hover{transform:translateY(-4px);box-shadow:0 30px 60px -30px rgba(20,30,120,.45)}
+.card svg{display:block;width:100%;height:auto}
+.card .b{padding:24px 26px 26px;display:flex;flex-direction:column;gap:10px;flex:1}
+.card .st{align-self:flex-start;font-size:13px;font-weight:600;padding:5px 12px;border-radius:999px}
+.st.live{background:#dcffe9;color:#0b6b35}
+.st.wip{background:var(--tagbg);color:var(--tagink)}
+.card h3{font-size:28px;letter-spacing:-.01em}
+.card p{margin:0;color:var(--mute)}
+.card a{margin-top:auto;padding-top:10px;font-weight:600;color:light-dark(#2340ff,#9fb0ff);text-decoration:none}
+.card a:hover{text-decoration:underline}
+.card a:not([href]){color:var(--mute);font-weight:500}
+.more{margin:28px 0 0;color:var(--mute)}.more a{color:light-dark(#2340ff,#9fb0ff);font-weight:600;text-decoration:none}
+</style>
+<section class="band sec" id="proj"><div class="in">
+<h2><span lang="pt">Projetos</span><span lang="en">Projects</span></h2>
+<p class="sub"><span lang="pt">O que eu construo fora do expediente.</span><span lang="en">What I build after hours.</span></p>
+<div class="grid">
+
+<article class="card">
+<svg viewBox="0 0 400 200" aria-hidden="true">
+<rect width="400" height="200" fill="#ff6a3d"/>
+<circle cx="340" cy="40" r="70" fill="#ff8a63"/>
+<g transform="translate(110 34)">
+<rect x="6" y="10" width="180" height="150" rx="16" fill="#b33d17" opacity=".35"/>
+<rect x="0" y="0" width="180" height="150" rx="16" fill="#fff"/>
+<rect x="0" y="0" width="180" height="36" rx="16" fill="#1b0a05"/><rect x="0" y="20" width="180" height="16" fill="#1b0a05"/>
+<circle cx="40" cy="-4" r="6" fill="#1b0a05"/><circle cx="140" cy="-4" r="6" fill="#1b0a05"/>
+<g fill="#ffe3d6"><rect x="16" y="50" width="30" height="26" rx="6"/><rect x="56" y="50" width="30" height="26" rx="6"/><rect x="136" y="50" width="30" height="26" rx="6"/><rect x="16" y="86" width="30" height="26" rx="6"/><rect x="96" y="86" width="30" height="26" rx="6"/><rect x="136" y="86" width="30" height="26" rx="6"/><rect x="56" y="122" width="30" height="20" rx="6"/></g>
+<rect x="96" y="50" width="30" height="26" rx="6" fill="#2340ff"/><path d="M103 63l5 5 10-11" stroke="#fff" stroke-width="3.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="56" y="86" width="30" height="26" rx="6" fill="#2340ff"/><path d="M63 99l5 5 10-11" stroke="#fff" stroke-width="3.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="16" y="122" width="30" height="20" rx="6" fill="#ff6a3d"/><path d="M26 127l10 10M36 127l-10 10" stroke="#fff" stroke-width="3" stroke-linecap="round"/>
+</g>
+</svg>
+<div class="b">
+<span class="st live"><span lang="pt">No ar · beta</span><span lang="en">Live · beta</span></span>
+<h3>Vcrox</h3>
+<p lang="pt">Agenda, presença e relatório mensal para personal trainers. Validei a ideia com um personal antes de construir; ele aprovou a demo e pediu acesso para os alunos. A versão real está em produção.</p>
+<p lang="en">Scheduling, attendance and monthly reports for personal trainers. I validated it with a trainer before building; he approved the demo and asked for student access. The real version is in production.</p>
+<a><span lang="pt">Repositório privado</span><span lang="en">Private repository</span></a>
+</div>
+</article>
+
+<article class="card">
+<svg viewBox="0 0 400 200" aria-hidden="true">
+<rect width="400" height="200" fill="#ffc46b"/>
+<g transform="translate(40 50)">
+<rect width="70" height="90" rx="10" fill="#fff"/><path d="M14 22H56M14 38H56M14 54H44M14 70H50" stroke="#e0a64a" stroke-width="5" stroke-linecap="round"/>
+<path d="M84 45H128" stroke="#0d1366" stroke-width="5" stroke-dasharray="6 7"/><path d="M124 36l12 9-12 9" fill="none" stroke="#0d1366" stroke-width="5" stroke-linejoin="round"/>
+<g transform="translate(146 6)"><path d="M0 14V66A40 12 0 0 0 80 66V14" fill="#2340ff"/><ellipse cx="40" cy="14" rx="40" ry="12" fill="#4b62ff"/><path d="M0 40A40 12 0 0 0 80 40" fill="none" stroke="#9fb0ff" stroke-width="3"/></g>
+<path d="M240 45H262" stroke="#0d1366" stroke-width="5" stroke-dasharray="6 7"/>
+<g transform="translate(266 4)"><rect width="60" height="84" rx="10" fill="#0d1366"/><rect x="12" y="46" width="9" height="26" rx="2" fill="#ff6a3d"/><rect x="26" y="30" width="9" height="42" rx="2" fill="#ffc46b"/><rect x="40" y="16" width="9" height="56" rx="2" fill="#5dffa1"/></g>
+</g>
+<g font-family="Inter,sans-serif" font-weight="700" font-size="13" fill="#0d1366"><text x="75" y="166" text-anchor="middle">API</text><text x="226" y="166" text-anchor="middle">Postgres</text><text x="336" y="166" text-anchor="middle">BI</text></g>
+</svg>
+<div class="b">
+<span class="st live"><span lang="pt">Público</span><span lang="en">Public</span></span>
+<h3>ETL CVM</h3>
+<p lang="pt">Pipeline de dados públicos de corretoras da CVM: começou como script em Python e Pandas e evoluiu para um fluxo automático no n8n, com upsert no Postgres (Supabase) e dashboard no Power BI.</p>
+<p lang="en">A pipeline for public brokerage data from Brazil's securities regulator: it started as a Python and Pandas script and grew into an automated n8n flow, upserting into Postgres (Supabase) with a Power BI dashboard.</p>
+<a href="https://github.com/Motabcc/etl-corretoras-cvm-analytics">GitHub →</a>
+</div>
+</article>
+
+<article class="card">
+<svg viewBox="0 0 400 200" aria-hidden="true">
+<rect width="400" height="200" fill="#2340ff"/>
+<circle cx="60" cy="170" r="90" fill="#3a55ff"/>
+<g transform="translate(200 150)">
+<path d="M-110 0 A110 110 0 0 1 110 0" fill="none" stroke="#1a2be0" stroke-width="26"/>
+<path d="M-110 0 A110 110 0 0 1 40 -103" fill="none" stroke="#ffc46b" stroke-width="26"/>
+<path d="M40 -103 A110 110 0 0 1 85 -70" fill="none" stroke="#ff6a3d" stroke-width="26"/>
+<path d="M0 0 L58 -64" stroke="#fff" stroke-width="7" stroke-linecap="round"/>
+<circle r="14" fill="#fff"/><circle r="6" fill="#2340ff"/>
+</g>
+<g font-family="Sora,sans-serif" font-weight="700" font-size="15" fill="#fff"><text x="30" y="40">tokens</text><text x="300" y="40">$ / mês</text></g>
+</svg>
+<div class="b">
+<span class="st wip"><span lang="pt">Em construção</span><span lang="en">In progress</span></span>
+<h3>CostDrip</h3>
+<p lang="pt">Raio-x de custo de IA: ferramenta para startups B2B enxergarem quanto gastam em ferramentas e tokens de IA, sem precisar checar ferramenta por ferramenta.</p>
+<p lang="en">An AI cost x-ray: a tool for B2B startups to see what they spend on AI tools and tokens, without checking each tool one by one.</p>
+<a><span lang="pt">Repositório privado</span><span lang="en">Private repository</span></a>
+</div>
+</article>
+
+<article class="card">
+<svg viewBox="0 0 400 200" aria-hidden="true">
+<rect width="400" height="200" fill="#0d1366"/>
+<g transform="translate(200 100)" fill="none" stroke="#3b47c9" stroke-width="2">
+<circle r="30"/><circle r="60"/><circle r="90"/><path d="M-100 0H100M0 -100V100"/>
+</g>
+<path d="M200 100 L290 52 A100 100 0 0 0 200 0Z" fill="#5dffa1" opacity=".22"/>
+<path d="M200 100 L290 52" stroke="#5dffa1" stroke-width="3"/>
+<g fill="#ffc46b"><circle cx="252" cy="66" r="7"/><circle cx="150" cy="140" r="6"/><circle cx="236" cy="160" r="5"/><circle cx="128" cy="72" r="5"/></g>
+<circle cx="252" cy="66" r="14" fill="none" stroke="#ffc46b" stroke-width="2" opacity=".6"/>
+<text x="268" y="92" font-family="Inter,sans-serif" font-weight="600" font-size="13" fill="#fff">hackathon</text>
+</svg>
+<div class="b">
+<span class="st wip"><span lang="pt">Em construção</span><span lang="en">In progress</span></span>
+<h3>HackRadar</h3>
+<p lang="pt">Agente que reúne os hackathons do Brasil num só lugar. É meu laboratório para estudar agentes e RAG.</p>
+<p lang="en">An agent that gathers Brazil's hackathons in one place. It's my lab for learning agents and RAG.</p>
+<a><span lang="pt">Repositório privado</span><span lang="en">Private repository</span></a>
+</div>
+</article>
+</div>
+<p class="more"><span lang="pt">Mais no GitHub: MapReduce com Hadoop, Haskell, Prolog e FreeRTOS</span><span lang="en">More on GitHub: MapReduce with Hadoop, Haskell, Prolog and FreeRTOS</span> · <a href="https://github.com/Motabcc">github.com/Motabcc →</a></p>
+</div></section>
+
+<style>
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:clamp(28px,5vw,72px)}
+.two h3{font-size:26px;margin-bottom:20px}
+.stack{display:grid;gap:18px}
+.stack div p{margin:0 0 10px;font-size:14px;font-weight:600;color:var(--mute)}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips span{padding:9px 15px;border-radius:12px;background:var(--card);border:1px solid var(--line);font-weight:600;font-size:15px}
+.chips.l span{border-style:dashed;color:var(--mute)}
+.edu{background:var(--deep);color:#fff;border-radius:24px;padding:clamp(26px,3.5vw,40px);position:relative;overflow:hidden}
+.edu::after{content:"";position:absolute;right:-60px;bottom:-60px;width:220px;height:220px;border-radius:50%;background:radial-gradient(#ffc46b,#ff6a3d 60%,transparent 61%);opacity:.9}
+.edu .lead{font:800 clamp(26px,3vw,34px)/1.1 Sora,sans-serif;margin:0 0 8px;position:relative;z-index:1}
+.edu p{position:relative;z-index:1;margin:0 0 14px;opacity:.88;max-width:26em}
+.edu .pill{display:inline-block;background:rgba(255,255,255,.14);border-radius:999px;padding:6px 14px;font-weight:600;font-size:14px;margin-bottom:22px}
+</style>
+<section class="band sec"><div class="in two">
+<div>
+<h3>Stack</h3>
+<div class="stack">
+<div><p lang="pt">Uso no dia a dia</p><p lang="en">Daily drivers</p><div class="chips"><span>TypeScript</span><span>Postgres</span><span>Docker</span><span>Git</span><span>Linux</span></div></div>
+<div><p lang="pt">Também programo em</p><p lang="en">Also write</p><div class="chips"><span>Java</span><span>Python</span><span>C++</span><span>SQL</span></div></div>
+<div><p lang="pt">Estudando agora</p><p lang="en">Learning now</p><div class="chips l"><span>AWS</span><span>Haskell</span><span>Prolog</span><span lang="pt">Engenharia de dados</span><span lang="en">Data engineering</span><span lang="pt">Agentes e RAG</span><span lang="en">Agents &amp; RAG</span></div></div>
+<div><p lang="pt">Idiomas</p><p lang="en">Languages</p><div class="chips"><span lang="pt">Português nativo</span><span lang="en">Portuguese · native</span><span lang="pt">Inglês · aulas semanais</span><span lang="en">English · weekly classes</span></div></div>
+</div>
+</div>
+<div class="edu">
+<span class="pill">PUCPR</span>
+<p class="lead"><span lang="pt">Ciência da Computação</span><span lang="en">BSc in Computer Science</span></p>
+<p><span lang="pt">4º período · formatura prevista em 2028</span><span lang="en">4th semester · graduating 2028</span></p>
+<p><span lang="pt">Onde quero chegar: engenharia de dados e sistemas que lidam com muito volume. Big data é a área de que mais gosto.</span><span lang="en">Where I'm heading: data engineering and systems that handle a lot of volume. Big data is the area I enjoy most.</span></p>
+</div>
+</div></section>
+
+<style>
+footer{position:relative;color:#fff;background:linear-gradient(180deg,#1a28c9,#0a0f55);overflow:hidden;padding-bottom:0}
+footer .in{position:relative;z-index:1}
+footer h2{font-size:clamp(44px,8vw,104px);font-weight:800;letter-spacing:-.035em;margin-bottom:20px}
+footer h2 em{font-style:normal;color:var(--sun)}
+footer p{max-width:34em;opacity:.9;margin:0 0 28px;font-size:18px}
+footer .hills{display:block;width:100%;height:auto;margin-top:clamp(40px,6vw,80px)}
+footer small{position:absolute;left:0;right:0;bottom:16px;text-align:center;font-size:13px;opacity:.75;z-index:2}
+</style>
+<footer class="band" id="contato">
+<div class="in">
+<h2><span lang="pt">Vamos <em>conversar</em></span><span lang="en">Let's <em>talk</em></span></h2>
+<p><span lang="pt">Aberto a conversar sobre engenharia, dados, automação e projetos. O melhor jeito de falar comigo é por e-mail.</span><span lang="en">Happy to talk engineering, data, automation and projects. Email is the best way to reach me.</span></p>
+<div class="cta">
+<a class="p" href="mailto:gmota.oficial@gmail.com">gmota.oficial@gmail.com</a>
+<a class="s" href="https://github.com/Motabcc">github.com/Motabcc</a>
+<a class="s" href="https://www.linkedin.com/in/gabriel-mota1511/">LinkedIn</a>
+</div>
+</div>
+<svg class="hills" viewBox="0 0 1440 160" preserveAspectRatio="none" aria-hidden="true">
+<path d="M0 80 C 200 30 380 50 560 70 S 900 20 1100 50 1320 40 1440 60 V160 H0Z" fill="#2a22a0" opacity=".8"/>
+<path d="M0 120 C 220 90 420 100 640 110 S 1060 80 1440 100 V160 H0Z" fill="#0a0c1c"/>
+</svg>
+<small>Gabriel Mota · Campo Largo, PR</small>
+</footer>
+
+<script>
+{
+const root=document.documentElement;
+const btn=document.getElementById('lang');
+const nav=document.getElementById('nav');
+const set=l=>{root.dataset.lang=l;root.lang=l==='en'?'en':'pt-BR';try{localStorage.setItem('gm-lang',l)}catch(e){}};
+let start='pt';
+try{start=localStorage.getItem('gm-lang')||'pt'}catch(e){}
+if(location.hash==='#en')start='en';
+set(start);
+btn.addEventListener('click',()=>set(root.dataset.lang==='pt'?'en':'pt'));
+addEventListener('hashchange',()=>{if(location.hash==='#en')set('en')});
+const onScroll=()=>nav.classList.toggle('solid',scrollY>40);
+addEventListener('scroll',onScroll,{passive:true});onScroll();
+}
+</script>
+</body>
+</html>

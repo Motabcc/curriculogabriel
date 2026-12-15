@@ -1,9 +1,11 @@
-# Gabriel Mota — site pessoal
+# Gabriel Mota — personal site
 
-Currículo online em português e inglês: experiência, projetos, o que estou estudando e contato.
+🌐 **[motabcc.vercel.app](https://motabcc.vercel.app)**
 
-- Uma página só (`index.html`), HTML + CSS puros, sem build.
-- Troca de idioma pelo botão PT/EN (ou abrindo com `#en` no fim do link).
-- Publicado com GitHub Pages.
+My personal site and online résumé, in English and Portuguese: who I am, what I've built, skills and contact.
 
-**Contato:** gmota.oficial@gmail.com · [LinkedIn](https://www.linkedin.com/in/gabriel-mota1511/)
+- A single `index.html`, plain HTML, CSS and a little JavaScript, no build step.
+- Language toggle (EN/PT); open it in Portuguese with [`#pt`](https://motabcc.vercel.app/#pt).
+- Deployed on Vercel on every push to `main`.
+
+**Contact:** gmota.oficial@gmail.com · [LinkedIn](https://www.linkedin.com/in/gabriel-mota1511/)

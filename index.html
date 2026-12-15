@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="pt-BR" data-lang="pt">
+<html lang="en" data-lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -303,10 +303,32 @@ main h2{font-size:20px!important;margin-top:80px!important}
 .likes{display:flex;flex-wrap:wrap;gap:8px}
 .likes span{padding:6px 13px;border:1px solid var(--line);border-radius:999px;font-size:15px}
 </style>
-<h2><span lang="pt">Do que eu gosto</span><span lang="en">What I'm into</span></h2>
+<h2><span lang="pt">Competências</span><span lang="en">Skills</span></h2>
 <p lang="pt">Big data, automação e linguagens que me fazem pensar diferente, tipo Haskell e Prolog. No dia a dia uso TypeScript, Postgres e Docker; na faculdade passei por Java, C++, Python e SQL. Vou em palestra e evento sempre que dá, por curiosidade, e muita coisa que eu faço começou num deles.</p>
 <p lang="en">Big data, automation and languages that make me think differently, like Haskell and Prolog. Day to day I use TypeScript, Postgres and Docker; at university I've worked with Java, C++, Python and SQL. I go to talks and events whenever I can, out of curiosity, and a lot of what I do started at one.</p>
-<div class="likes"><span>TypeScript</span><span>Python</span><span>SQL</span><span>Postgres</span><span>Docker</span><span>n8n</span><span>Haskell</span><span>Prolog</span><span>Java</span><span>C++</span></div>
+<style>
+.skills{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:14px;margin-top:22px}
+.skills section{border:1px solid var(--line);border-radius:16px;padding:16px 18px}
+.skills h3{margin:0 0 10px;font-size:15px;font-weight:600;display:flex;align-items:center;gap:8px}
+.skills h3::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--acc)}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chips>span{padding:5px 11px;border-radius:999px;font-size:14.5px;background:var(--soft);color:light-dark(#7a2e0e,#ffd2bd)}
+.chips>span.s{background:none;border:1px dashed var(--mute);color:var(--mute)}
+.legend{margin-top:12px;font-size:14px;color:var(--mute);display:flex;gap:16px;flex-wrap:wrap;align-items:center}
+.legend i{display:inline-block;width:22px;height:12px;border-radius:999px;vertical-align:-1px;margin-right:6px}
+@media(min-width:1000px){.skills{grid-template-columns:repeat(2,minmax(0,1fr))!important}.chips>span{font-size:15.5px}}
+</style>
+<div class="skills" id="skills">
+<section><h3><span lang="pt">Linguagens</span><span lang="en">Languages</span></h3><div class="chips"><span>TypeScript</span><span>Python</span><span>SQL</span><span>Java</span><span>C++</span><span>JavaScript</span><span class="s">Haskell</span><span class="s">Prolog</span></div></section>
+<section><h3><span lang="pt">Dados</span><span lang="en">Data</span></h3><div class="chips"><span>PostgreSQL</span><span>Pandas</span><span>ETL</span><span>n8n</span><span>Supabase</span><span>Power BI</span><span>MapReduce / Hadoop</span><span class="s"><span lang="pt">Engenharia de dados</span><span lang="en">Data engineering</span></span><span class="s"><span lang="pt">Governança de dados (DAMA)</span><span lang="en">Data governance (DAMA)</span></span></div></section>
+<section><h3><span lang="pt">Backend e arquitetura</span><span lang="en">Backend & architecture</span></h3><div class="chips"><span>APIs REST / HTTP</span><span><span lang="pt">Arquitetura hexagonal</span><span lang="en">Hexagonal architecture</span></span><span>DDD</span><span><span lang="pt">Automação de processos</span><span lang="en">Process automation</span></span><span><span lang="pt">E-mail transacional (Resend)</span><span lang="en">Transactional email (Resend)</span></span><span class="s"><span lang="pt">Testes unitários</span><span lang="en">Unit testing</span></span></div></section>
+<section><h3><span lang="pt">Infra e ferramentas</span><span lang="en">Infra & tools</span></h3><div class="chips"><span>Docker</span><span>Git / GitHub</span><span>Linux</span><span>Vercel</span><span>Storybook</span><span class="s">AWS</span></div></section>
+<section><h3><span lang="pt">IA</span><span lang="en">AI</span></h3><div class="chips"><span><span lang="pt">LLMs no dia a dia</span><span lang="en">LLMs day to day</span></span><span><span lang="pt">Custo de IA / FinOps</span><span lang="en">AI cost / FinOps</span></span><span class="s"><span lang="pt">Agentes</span><span lang="en">Agents</span></span><span class="s">RAG</span></div></section>
+<section><h3><span lang="pt">Sistemas e suporte</span><span lang="en">Systems & support</span></h3><div class="chips"><span><span lang="pt">Hardware e redes</span><span lang="en">Hardware & networking</span></span><span>Help desk</span><span><span lang="pt">Gestão de incidentes</span><span lang="en">Incident management</span></span><span>FreeRTOS</span></div></section>
+<section><h3><span lang="pt">Produto</span><span lang="en">Product</span></h3><div class="chips"><span><span lang="pt">Mapeamento de processos</span><span lang="en">Process mapping</span></span><span>Shape Up</span><span>Notion</span><span>Slack</span></div></section>
+<section><h3><span lang="pt">Idiomas</span><span lang="en">Languages spoken</span></h3><div class="chips"><span><span lang="pt">Português nativo</span><span lang="en">Portuguese (native)</span></span><span class="s"><span lang="pt">Inglês</span><span lang="en">English</span></span></div></section>
+</div>
+<p class="legend"><span><i style="background:var(--soft)"></i><span lang="pt">uso na prática</span><span lang="en">hands-on</span></span><span><i style="border:1px dashed var(--mute)"></i><span lang="pt">estudando</span><span lang="en">learning</span></span></p>
 
 <style>
 .learn{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:14px}
@@ -362,9 +384,17 @@ main h2{font-size:20px!important;margin-top:80px!important}
 .ft h2::before{display:none}
 .ft h2 em{font-style:normal;color:#ffc46b}
 .ft .cta{margin:18px 0 0;opacity:.9;max-width:30em}
-.ft nav{display:grid;gap:10px;justify-items:start}
-.ft nav a{color:#fff;text-decoration:none;font-weight:600;display:inline-flex;gap:10px;align-items:center;padding:8px 0;border-bottom:1px solid rgba(255,255,255,.25)}
-.ft nav a:hover{color:#ffc46b}
+.ft nav{display:grid;gap:10px}
+.ft nav a{display:flex;align-items:center;gap:14px;padding:12px 16px;border-radius:14px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.18);color:#fff;text-decoration:none;transition:background .15s,transform .15s}
+.ft nav a:hover{background:rgba(255,255,255,.16);color:#fff;transform:translateX(3px)}
+.ft nav .ic{flex:none;display:grid;place-items:center;width:38px;height:38px;border-radius:10px;background:rgba(255,255,255,.14)}
+.ft nav a:first-child .ic{background:var(--acc)}
+.ft nav .ic svg{width:20px;height:20px}
+.ft nav .t{display:grid;flex:1;line-height:1.3}
+.ft nav small{font-size:13px;opacity:.7}
+.ft nav strong{font-weight:600;font-size:15px;overflow-wrap:anywhere}
+.ft nav .ar{flex:none;opacity:.55;transition:opacity .15s}
+.ft nav a:hover .ar{opacity:1;color:#ffc46b}
 .ft .base{max-width:1080px;margin:0 auto;padding:18px 20px 26px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-size:14px;opacity:.75;border-top:1px solid rgba(255,255,255,.15)}
 @media(max-width:720px){.ft .in{grid-template-columns:minmax(0,1fr)}}
 </style>
@@ -376,22 +406,22 @@ main h2{font-size:20px!important;margin-top:80px!important}
 <p class="cta"><span lang="pt">Quer trocar ideia sobre dados, projeto ou hackathon? Me chama.</span><span lang="en">Want to talk data, projects or hackathons? Reach out.</span></p>
 </div>
 <nav aria-label="Contato">
-<a href="mailto:gmota.oficial@gmail.com">gmota.oficial@gmail.com →</a>
-<a href="https://www.linkedin.com/in/gabriel-mota1511/">LinkedIn →</a>
-<a href="https://github.com/Motabcc">GitHub →</a>
+<a href="mailto:gmota.oficial@gmail.com"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg></span><span class="t"><small>E-mail</small><strong>gmota.oficial@gmail.com</strong></span><span class="ar" aria-hidden="true">→</span></a>
+<a href="https://www.linkedin.com/in/gabriel-mota1511/"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true" fill="#fff"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.5h4V21H3zM9.5 9.5h3.8v1.6h.1c.5-1 1.8-2 3.8-2 4 0 4.8 2.6 4.8 6V21h-4v-5.2c0-1.3 0-2.9-1.8-2.9s-2.1 1.4-2.1 2.8V21h-4z"/></svg></span><span class="t"><small>LinkedIn</small><strong>in/gabriel-mota1511</strong></span><span class="ar" aria-hidden="true">→</span></a>
+<a href="https://github.com/Motabcc"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true" fill="#fff"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.56v-2c-3.2.7-3.87-1.37-3.87-1.37-.52-1.33-1.28-1.69-1.28-1.69-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.18 1.76 1.18 1.03 1.76 2.69 1.25 3.35.96.1-.74.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.29 1.18-3.09-.12-.29-.51-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.62 1.59.23 2.76.11 3.05.74.8 1.18 1.83 1.18 3.09 0 4.42-2.69 5.39-5.25 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.79.56A11.5 11.5 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z"/></svg></span><span class="t"><small>GitHub</small><strong>@Motabcc</strong></span><span class="ar" aria-hidden="true">→</span></a>
 </nav>
 </div>
 <div class="base">
 <span>© 2026 Gabriel Mota · Campo Largo, PR</span>
-<span lang="pt">Feito em Campo Largo, entre a faculdade e o treino.</span><span lang="en">Made in Campo Largo, between classes and the gym.</span>
+<span lang="pt">Regras simples podem gerar coisas complexas. Ideia central de <i>A New Kind of Science</i>, do Stephen Wolfram.</span><span lang="en">Simple rules can produce complex things. The core idea of Stephen Wolfram's <i>A New Kind of Science</i>.</span>
 </div>
 </footer>
 <script>
 {
 const root=document.documentElement,btn=document.getElementById('lang');
 const set=l=>{root.dataset.lang=l;root.lang=l==='en'?'en':'pt-BR';try{localStorage.setItem('gm-lang',l)}catch(e){}};
-let start='pt';try{start=localStorage.getItem('gm-lang')||'pt'}catch(e){}
-if(location.hash==='#en')start='en';
+let start='en';try{start=localStorage.getItem('gm-lang')||'en'}catch(e){}
+if(location.hash==='#pt')start='pt';if(location.hash==='#en')start='en';
 set(start);
 btn.addEventListener('click',()=>set(root.dataset.lang==='pt'?'en':'pt'));
 }

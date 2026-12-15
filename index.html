@@ -43,9 +43,22 @@ main h2{font-size:20px!important;margin-top:80px!important}
 .learn p{font-size:17px!important}
 .likes span{font-size:16px;padding:8px 15px}
 }
+<style>
+#prog{position:fixed;top:0;left:0;height:3px;width:100%;background:linear-gradient(90deg,#ff5a1f,#ffc46b);transform-origin:0 50%;transform:scaleX(0);z-index:50;pointer-events:none}
+.js .pre{opacity:0;transform:translateY(28px) scale(.98)}
+.js .rv{transition:opacity .7s cubic-bezier(.2,.7,.2,1),transform .7s cubic-bezier(.2,.7,.2,1);transition-delay:var(--d,0ms)}
+.js .chips.pre>span{opacity:0;transform:translateY(8px) scale(.9)}
+.js .chips>span{transition:opacity .4s ease,transform .4s ease;transition-delay:var(--d,0ms)}
+.js .path.pre,.js .chips.pre{opacity:1;transform:none}
+.path{transition:border-color .3s}
+.js .path.pre li{opacity:0;transform:translateX(-14px)}
+.js .path li{transition:opacity .6s ease,transform .6s ease;transition-delay:var(--d,0ms)}
+.scene,.hero .txt,.stars{will-change:transform}
+@media (prefers-reduced-motion:reduce){#prog{display:none}.js .pre,.js .chips.pre>span,.js .path.pre li{opacity:1!important;transform:none!important}}
 </style>
 </head>
 <body>
+<div id="prog" aria-hidden="true"></div>
 <style>
 .hero{background:linear-gradient(180deg,#0b1150 0%,#1b2bc4 55%,#4152ff 80%,#ff8a5c 100%);color:#fff;position:relative;overflow:hidden}
 .hero .wrap{max-width:1120px;margin:0 auto;padding:22px 20px 0;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(20px,4vw,56px);align-items:end}
@@ -260,17 +273,18 @@ main h2{font-size:20px!important;margin-top:80px!important}
 </div>
 </a></article>
 <article id="costdrip">
-<svg viewBox="0 0 400 200" aria-hidden="true">
+<svg viewBox="0 0 400 200" role="img" aria-label="Logo do CostDrip">
 <rect width="400" height="200" fill="#2340ff"/>
-<circle cx="60" cy="170" r="90" fill="#3a55ff"/>
-<g transform="translate(200 150)">
-<path d="M-110 0 A110 110 0 0 1 110 0" fill="none" stroke="#1a2be0" stroke-width="26"/>
-<path d="M-110 0 A110 110 0 0 1 40 -103" fill="none" stroke="#ffc46b" stroke-width="26"/>
-<path d="M40 -103 A110 110 0 0 1 85 -70" fill="none" stroke="#ff6a3d" stroke-width="26"/>
-<path d="M0 0 L58 -64" stroke="#fff" stroke-width="7" stroke-linecap="round"/>
-<circle r="14" fill="#fff"/><circle r="6" fill="#2340ff"/>
+<circle cx="350" cy="30" r="90" fill="#3a55ff"/>
+<g transform="translate(40 44) scale(.21875)">
+<rect width="512" height="512" rx="114" fill="#0d1366"/>
+<path d="M256 84C256 84 384 232 384 316A128 128 0 0 1 128 316C128 232 256 84 256 84Z" fill="#ffc46b"/>
+<path d="M196 284L238 318 196 352" fill="none" stroke="#0d1366" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M262 356H318" stroke="#0d1366" stroke-width="30" stroke-linecap="round"/>
 </g>
-<g font-family="Sora,sans-serif" font-weight="700" font-size="15" fill="#fff"><text x="30" y="40">tokens</text><text x="300" y="40">$ / mês</text></g>
+<text x="172" y="112" font-family="Instrument Sans,sans-serif" font-weight="700" font-size="44" letter-spacing="-1" fill="#fff">cost<tspan fill="#ffc46b">drip</tspan></text>
+<text lang="pt" x="174" y="146" font-family="Instrument Sans,sans-serif" font-weight="500" font-size="14" fill="#c9d0ff">tokens · custo · relatório</text>
+<text lang="en" x="174" y="146" font-family="Instrument Sans,sans-serif" font-weight="500" font-size="14" fill="#c9d0ff">tokens · cost · reports</text>
 </svg>
 <div class="b">
 <h3>CostDrip <span class="tag"><span lang="pt">em construção</span><span lang="en">in progress</span></span></h3>
@@ -424,6 +438,28 @@ let start='en';try{start=localStorage.getItem('gm-lang')||'en'}catch(e){}
 if(location.hash==='#pt')start='pt';if(location.hash==='#en')start='en';
 set(start);
 btn.addEventListener('click',()=>set(root.dataset.lang==='pt'?'en':'pt'));
+}
+</script>
+<script>
+{
+const R=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const prog=document.getElementById('prog'),scene=document.querySelector('.scene'),txt=document.querySelector('.hero .txt'),stars=document.querySelector('.stars'),hero=document.querySelector('.hero');
+let tick=false;
+const onScroll=()=>{tick=false;const y=scrollY,h=document.documentElement.scrollHeight-innerHeight;prog.style.transform='scaleX('+(h>0?Math.min(1,y/h):0)+')';
+if(R)return;const hh=hero.offsetHeight;if(y<hh*1.2){scene.style.transform='translateY('+(y*.18)+'px)';txt.style.transform='translateY('+(y*.32)+'px)';txt.style.opacity=String(Math.max(0,1-y/(hh*.75)));stars.style.transform='translateY('+(y*.5)+'px)';}};
+addEventListener('scroll',()=>{if(!tick){tick=true;requestAnimationFrame(onScroll)}},{passive:true});onScroll();
+if(!R&&'IntersectionObserver' in window){
+document.documentElement.classList.add('js');
+const targets=[...document.querySelectorAll('main h2, .now .nw, .proj article, .skills section, .learn section, .legend, main > p')];
+const io=new IntersectionObserver(es=>{for(const e of es){if(e.isIntersecting){e.target.classList.remove('pre');io.unobserve(e.target)}}},{rootMargin:'0px 0px -8% 0px',threshold:.12});
+const groups=new Map();
+for(const el of targets){
+ const r=el.getBoundingClientRect();if(r.top<innerHeight*.92)continue;
+ const par=el.parentElement;const n=(groups.get(par)||0);groups.set(par,n+1);
+ el.style.setProperty('--d',(n%4)*90+'ms');el.classList.add('rv','pre');io.observe(el);}
+for(const c of document.querySelectorAll('.chips')){const r=c.getBoundingClientRect();if(r.top<innerHeight*.92)continue;[...c.children].forEach((x,i)=>x.style.setProperty('--d',(150+i*45)+'ms'));c.classList.add('pre');io.observe(c);}
+const pth=document.querySelector('.path');if(pth&&pth.getBoundingClientRect().top>innerHeight*.92){[...pth.children].forEach((x,i)=>x.style.setProperty('--d',i*140+'ms'));pth.classList.add('pre');io.observe(pth);}
+}
 }
 </script>
 </body>

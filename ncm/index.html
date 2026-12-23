@@ -5,6 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Revisão de NCM para lojas do Simples | Gabriel Mota</title>
 <meta name="description" content="Você manda a lista de produtos da loja. Eu devolvo cada NCM revisado, com o motivo e a fonte.">
+<meta name="theme-color" content="#0b5a3a">
 <meta name="robots" content="noindex">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://motabcc.vercel.app/ncm">
@@ -30,20 +31,21 @@ s{color:#b3261e;text-decoration-thickness:2px}
 .ok{color:#0b6b43;font-weight:600}
 .n{white-space:nowrap;font-variant-numeric:tabular-nums}
 
-.top{display:flex;justify-content:space-between;gap:16px;padding-block:18px;border-bottom:1px solid #dde3df}
+.hero{background:#0b5a3a;color:#fff}.hero .g{color:#cfe3d8}
+.top{display:flex;justify-content:space-between;gap:16px;padding-block:18px}
 .top b{font-weight:600}
 
-.abre{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:56px;align-items:center;padding-block:60px 68px}
+.abre{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:56px;align-items:center;padding-block:44px 72px}
 .abre p{margin-top:18px}
-.bt{display:inline-block;margin-top:28px;background:#0b6b43;color:#fff;text-decoration:none;font-weight:600;padding:14px 20px;border-radius:4px}
-.bt:hover{background:#085434}
+.bt{display:inline-block;margin-top:28px;background:#ffcf33;color:#17211c;text-decoration:none;font-weight:600;padding:14px 20px;border-radius:4px}
+.bt:hover{background:#ffdc66}.hero a:focus-visible{outline-color:#fff}
 .abre .g{margin-top:12px}
-.um{border-left:1px solid #dde3df;padding-left:40px}
+.um{background:#fff;color:#17211c;border-radius:4px;padding:32px 34px}
 .um s,.um .ok{display:block;font-size:clamp(34px,5vw,46px);line-height:1.2;letter-spacing:-.015em}
 .um s{font-weight:400;text-decoration-thickness:3px}
 .um p{margin:0 0 14px}.um p:last-child{margin:16px 0 0}
 
-.lista{background:#f3f6f4;padding-block:56px}
+.lista{background:#edf5f0;padding-block:56px}
 .cab,.li{display:grid;grid-template-columns:1.1fr .8fr .8fr 2.4fr;gap:6px 24px;padding-block:14px;border-bottom:1px solid #d3dbd6}
 .cab{margin-top:20px;padding-block:8px;color:#55615b}
 .li b{font-weight:600}
@@ -55,8 +57,8 @@ footer{border-top:1px solid #dde3df;padding-block:24px 40px;color:#55615b}
 footer p{max-width:none}
 
 @media(max-width:760px){
-.abre{grid-template-columns:1fr;gap:34px;padding-block:34px 44px}
-.um{border-left:0;border-top:1px solid #dde3df;padding:26px 0 0}
+.abre{grid-template-columns:1fr;gap:34px;padding-block:22px 40px}
+.um{padding:24px 22px}
 .lista{padding-block:42px}
 .cab{display:none}
 .li{grid-template-columns:auto 1fr;padding-block:18px}.li b,.li span:last-child{grid-column:1/-1}
@@ -66,9 +68,8 @@ footer p{max-width:none}
 </style>
 </head>
 <body>
+<div class="hero">
 <div class="w top"><b>Gabriel Mota</b><span class="g">Campo Largo, PR</span></div>
-
-<main>
 <div class="w abre">
 <div>
 <h1>Eu reviso o NCM dos produtos. Você só confere.</h1>
@@ -84,6 +85,9 @@ footer p{max-width:none}
 </div>
 </div>
 
+</div>
+
+<main>
 <div class="lista"><div class="w">
 <h2>Cada correção volta com o motivo</h2>
 <p>Você não precisa confiar em mim. Dá para conferir linha por linha.</p>

@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Revisão de NCM, Gabriel Mota</title>
+<meta name="description" content="Você manda a lista de produtos, eu devolvo com o NCM revisado e o motivo de cada correção.">
+<meta name="robots" content="noindex">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://motabcc.vercel.app/ncm">
+<meta property="og:title" content="Revisão de NCM para a mudança de março">
+<meta property="og:description" content="Você manda a lista de produtos, eu devolvo com o NCM revisado e o motivo de cada correção.">
+<meta property="og:image" content="https://motabcc.vercel.app/ncm/previa.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="627">
+<meta name="twitter:card" content="summary_large_image">
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#fff;color:#1b1b1a;font:18px/1.6 "Instrument Sans",system-ui,sans-serif}
+main{max-width:640px;margin:0 auto;padding:44px 20px 64px}
+p{margin:0 0 18px}
+.oi{font-size:24px;font-weight:600;line-height:1.3}
+a{color:inherit;text-decoration-color:#ff5a1f;text-decoration-thickness:2px;text-underline-offset:4px}
+.folha{margin:30px -8px 12px;border:1px solid #c9c9c4;font-size:15px;line-height:1.35;font-variant-numeric:tabular-nums}
+table{border-collapse:collapse;width:100%}
+th{background:#f1f1ee;font-weight:500;color:#5c5c57;text-align:left}
+th,td{border:1px solid #dcdcd7;padding:8px 9px;vertical-align:top}
+tr>:first-child{border-left:0}tr>:last-child{border-right:0}thead th{border-top:0}tbody tr:last-child td{border-bottom:0}
+.n{white-space:nowrap}
+s{display:block;color:#77776f;text-decoration-color:#d0201b;text-decoration-thickness:2px}
+.c{color:#c01a15;font-weight:600}
+button{all:unset;cursor:pointer;display:block;width:100%;text-decoration:underline dotted #c01a15;text-underline-offset:4px}
+button:focus-visible,a:focus-visible{outline:2px solid #ff5a1f;outline-offset:3px}
+.m td{background:#fff6d6;font-size:15px}
+.m[hidden]{display:none}
+.dica,.pe{font-size:15px;color:#5c5c57}
+.dica{margin-bottom:34px}
+.pe{margin-top:44px;font-size:14px}
+@media(min-width:700px){main{padding-top:76px}.folha{font-size:16px;margin-inline:-40px}}
+</style>
+</head>
+<body>
+<main>
+<p class="oi">Oi, aqui é o Gabriel, de Campo Largo.</p>
+<p>Estudo computação na PUCPR e trabalho com desenvolvimento.</p>
+<p>Em março, a nota de quem é do Simples passa a levar IBS e CBS. Cada produto da loja vai precisar do NCM e do cClassTrib certos, e imagino que conferir isso item por item seja a parte chata.</p>
+<p>Estou testando um jeito de tirar essa parte de você. Você me manda a lista de produtos e eu devolvo assim:</p>
+
+<div class="folha"><table>
+<thead><tr><th>Produto</th><th>NCM</th><th>cClassTrib</th></tr></thead>
+<tbody id="t"></tbody>
+</table></div>
+<p class="dica">É um exemplo. Usei produtos comuns de mercado e coloquei cinco erros de propósito. Toque nos sublinhados para ver o motivo.</p>
+
+<p>Não sou contador. Eu sugiro e mostro de onde tirei, quem decide é você.</p>
+<p>Também estou começando, então ainda não tenho cliente para te mostrar. Por isso os primeiros 50 produtos eu faço de graça. Se não ajudar, me fala, que isso também me serve.</p>
+<p>Para testar, só preciso da descrição e do NCM que está no sistema. Nada de dado do cliente.</p>
+<p>Gabriel Mota<br><a href="mailto:gmota.oficial@gmail.com">gmota.oficial@gmail.com</a><br><a href="https://www.linkedin.com/in/gabriel-mota1511">LinkedIn</a></p>
+
+<p class="pe">O prazo é 1º de março de 2027 na regra geral, com exceções em janeiro (<a href="https://www.cgibs.gov.br/upload/arquivos/202611/13061456-ato-conjunto-7-rfb-cgibs-alteracao-ato-4.pdf">Ato Conjunto RFB/CGIBS nº 7</a>). Os códigos do exemplo consideram venda comum no varejo, com base na <a href="https://www2.camara.leg.br/legin/fed/leicom/2025/leicomplementar-214-16-janeiro-2025-796905-anexo-pl.pdf">LC 214/2025</a>. Como essas reduções aparecem na nota do Simples ainda é uma dúvida minha, e quero ouvir você.</p>
+</main>
+<script>
+{
+const L=[
+["Arroz branco, 5 kg","1006.30.21","","200003"],
+["Feijão preto, 1 kg","0713.33.99","0713.33.19","200003","Estava como “outros feijões”. O preto tem código próprio. Alíquota zero, Anexo I, item 7."],
+["Leite integral, 1 L","0401.10.10","0401.20.10","200003","O código era de leite com até 1% de gordura. O integral passa disso. Alíquota zero, Anexo I, item 2."],
+["Café torrado, 500 g","0901.21.00","","200003"],
+["Óleo de soja, 900 ml","1507.10.00","1507.90.11","200034","Estava como óleo bruto. O refinado de até 5 litros é outro código, e é ele que entra na redução de 60%. Anexo VII, item 8."],
+["Papel higiênico","4818.10.00","","200035"],
+["Água sanitária, 1 L","2828.90.11","3808.94.19","200035","O código era do hipoclorito como produto químico. Aqui eu pediria o rótulo para confirmar. Redução de 60%, Anexo VIII, item 5."],
+["Detergente, 500 ml","3402.20.00","3402.50.00","000001","Esse código saiu da tabela na NCM de 2022. Detergente não está na lista com redução, então é tributação integral."],
+["Refrigerante, 2 L","2202.10.00","","000001"]
+];
+const t=document.getElementById("t");
+t.innerHTML=L.map(([p,a,b,c,m],i)=>`<tr><td>${m?`<button aria-expanded="${i==1}" aria-controls="m${i}">${p}</button>`:p}</td><td class="n">${b?`<s>${a}</s><span class="c">${b}</span>`:a}</td><td class="n">${c}</td></tr>${m?`<tr class="m" id="m${i}"${i==1?"":" hidden"}><td colspan="3">${m}</td></tr>`:""}`).join("");
+t.addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;const m=document.getElementById(b.getAttribute("aria-controls"));m.hidden=!m.hidden;b.setAttribute("aria-expanded",!m.hidden)});
+}
+</script>
+</body>
+</html>

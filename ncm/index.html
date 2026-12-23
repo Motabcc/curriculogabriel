@@ -5,6 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Revisão de NCM, Gabriel Mota</title>
 <meta name="description" content="Você manda a lista de produtos, eu devolvo com o NCM revisado e o motivo de cada correção.">
+<meta name="theme-color" content="#ffd52e">
 <meta name="robots" content="noindex">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://motabcc.vercel.app/ncm">
@@ -17,25 +18,26 @@
 <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
 *{box-sizing:border-box}
-body{margin:0;background:#fff;color:#1b1b1a;font:18px/1.6 "Instrument Sans",system-ui,sans-serif}
+body{margin:0;background:#ffd52e;color:#1c1a12;font:18px/1.6 "Instrument Sans",system-ui,sans-serif}
 main{max-width:640px;margin:0 auto;padding:44px 20px 64px}
 p{margin:0 0 18px}
-.oi{font-size:24px;font-weight:600;line-height:1.3}
-a{color:inherit;text-decoration-color:#ff5a1f;text-decoration-thickness:2px;text-underline-offset:4px}
-.folha{margin:30px -8px 12px;border:1px solid #c9c9c4;font-size:15px;line-height:1.35;font-variant-numeric:tabular-nums}
+.oi{font-size:clamp(36px,9vw,54px);font-weight:700;line-height:1.05;letter-spacing:-.02em;margin-bottom:22px;text-wrap:balance}
+a{color:inherit;text-decoration-color:#c01a15;text-decoration-thickness:2px;text-underline-offset:4px}
+.folha{margin:30px -8px 12px;background:#fff;border-radius:6px;overflow:hidden;box-shadow:0 6px 0 #d9ac00;font-size:15px;line-height:1.35;font-variant-numeric:tabular-nums}
 table{border-collapse:collapse;width:100%}
-th{background:#f1f1ee;font-weight:500;color:#5c5c57;text-align:left}
+th{background:#c01a15;border-color:#c01a15!important;font-weight:600;color:#fff;text-align:left}
 th,td{border:1px solid #dcdcd7;padding:8px 9px;vertical-align:top}
 tr>:first-child{border-left:0}tr>:last-child{border-right:0}thead th{border-top:0}tbody tr:last-child td{border-bottom:0}
 .n{white-space:nowrap}
 s{display:block;color:#77776f;text-decoration-color:#d0201b;text-decoration-thickness:2px}
 .c{color:#c01a15;font-weight:600}
 button{all:unset;cursor:pointer;display:block;width:100%;text-decoration:underline dotted #c01a15;text-underline-offset:4px}
-button:focus-visible,a:focus-visible{outline:2px solid #ff5a1f;outline-offset:3px}
-.m td{background:#fff6d6;font-size:15px}
+button:focus-visible,a:focus-visible{outline:3px solid #1c1a12;outline-offset:3px}
+.m td{background:#fff3bf;font-size:15px}
 .m[hidden]{display:none}
-.dica,.pe{font-size:15px;color:#5c5c57}
-.dica{margin-bottom:34px}
+.dica,.pe{font-size:15px;color:#4d4310}
+.dica{margin:22px 0 34px}
+.fim{font-weight:600;font-size:20px;line-height:1.5}
 .pe{margin-top:44px;font-size:14px}
 @media(min-width:700px){main{padding-top:76px}.folha{font-size:16px;margin-inline:-40px}}
 </style>
@@ -56,7 +58,7 @@ button:focus-visible,a:focus-visible{outline:2px solid #ff5a1f;outline-offset:3p
 <p>Não sou contador. Eu sugiro e mostro de onde tirei, quem decide é você.</p>
 <p>Também estou começando, então ainda não tenho cliente para te mostrar. Por isso os primeiros 50 produtos eu faço de graça. Se não ajudar, me fala, que isso também me serve.</p>
 <p>Para testar, só preciso da descrição e do NCM que está no sistema. Nada de dado do cliente.</p>
-<p>Gabriel Mota<br><a href="mailto:gmota.oficial@gmail.com">gmota.oficial@gmail.com</a><br><a href="https://www.linkedin.com/in/gabriel-mota1511">LinkedIn</a></p>
+<p class="fim">Gabriel Mota<br><a href="mailto:gmota.oficial@gmail.com">gmota.oficial@gmail.com</a><br><a href="https://www.linkedin.com/in/gabriel-mota1511">LinkedIn</a></p>
 
 <p class="pe">O prazo é 1º de março de 2027 na regra geral, com exceções em janeiro (<a href="https://www.cgibs.gov.br/upload/arquivos/202611/13061456-ato-conjunto-7-rfb-cgibs-alteracao-ato-4.pdf">Ato Conjunto RFB/CGIBS nº 7</a>). Os códigos do exemplo consideram venda comum no varejo, com base na <a href="https://www2.camara.leg.br/legin/fed/leicom/2025/leicomplementar-214-16-janeiro-2025-796905-anexo-pl.pdf">LC 214/2025</a>. Como essas reduções aparecem na nota do Simples ainda é uma dúvida minha, e quero ouvir você.</p>
 </main>
